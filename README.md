@@ -1,3 +1,10 @@
+<p align="center">
+  <img
+    src="./eyob-tesfu-github-banner.png"
+    alt="Eyob Tesfu - Technical Project Manager and Software Engineering Lead"
+    width="100%"
+  />
+</p>
 Hi, I'm Eyob Tesfu
 
 Senior Java Full-Stack Engineer | Digital Banking & Fintech
