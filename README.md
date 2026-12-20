@@ -81,24 +81,40 @@ Monitoring & Observability
   <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
   <img src="https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white" />
 </p>
-Featured Engineering Project
 
-MagNet eCommerce Platform
+## 🚀 Featured Engineering Project
 
-An ongoing personal engineering project focused on enterprise eCommerce architecture and microservices development.
+### MagNet eCommerce Platform
 
-Key engineering areas include:
+**Enterprise-Grade E-Commerce Platform | Microservices | Cloud-Native Architecture**
 
-- Java 21 and Spring Boot
+MagNet is an ongoing engineering project focused on designing and developing a scalable, modular, and maintainable eCommerce platform using modern enterprise technologies and cloud-native engineering practices.
+
+The project explores end-to-end eCommerce capabilities, distributed systems, service integration, automation, and production-oriented deployment practices.
+
+**Core Engineering Areas**
+
+- Enterprise microservices architecture
 - Identity and access management
 - Authentication and authorization
+- Product and inventory management
+- Shopping cart and checkout
+- Order and payment processing
+- Event-driven communication with Apache Kafka
 - PostgreSQL and database migrations
-- Apache Kafka and event-driven communication
 - Docker and Kubernetes
-- CI/CD and GitOps
+- CI/CD automation and GitOps with Argo CD
 - Monitoring and observability
 
-[Explore MagNet eCommerce](https://github.com/MagNet-ecommerce-platform)
+**Technology Stack**
+
+Java 21 | Spring Boot | PostgreSQL | Apache Kafka | Docker | Kubernetes | GitHub Actions | Helm | Argo CD
+
+**Explore the Project**
+
+- [Main Project Repository](https://github.com/MagNet-ecommerce-platform/magnet-ecommerce-platform)
+- [GitOps Repository](https://github.com/MagNet-ecommerce-platform/magnet-ecommerce-gitops)
+- [MagNet Organization](https://github.com/MagNet-ecommerce-platform)
 
 Education
 
